@@ -1,0 +1,665 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [
+    {
+      "type" : "Feature",
+      "id" : 0,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.448339188376,
+          0.52526931898630203
+        ]
+      },
+      "properties" : {
+        "FID" : 0,
+        "No" : 1,
+        "Nama_Pemet" : "Kantor Telkom (Gd, Jl. Jend. Sudirman No.199)",
+        "X" : 101.448339,
+        "Y" : 0.52526899999999999,
+        "Foto_Dokum" : "/image/1.jpg",
+        "F6" : "Thania",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 1,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.453745480046,
+          0.52577552932444405
+        ]
+      },
+      "properties" : {
+        "FID" : 1,
+        "No" : 2,
+        "Nama_Pemet" : "SMAN 1 Pekanbaru (Jl. Sultan Syarif Qasim No.159)",
+        "X" : 101.453745,
+        "Y" : 0.52577600000000002,
+        "Foto_Dokum" : "/image/2.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 2,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.452690289204,
+          0.52460041444633898
+        ]
+      },
+      "properties" : {
+        "FID" : 2,
+        "No" : 3,
+        "Nama_Pemet" : "Fakultas Kedokteran Unri (Jl. Diponegoro No.1)",
+        "X" : 101.45269,
+        "Y" : 0.52459999999999996,
+        "Foto_Dokum" : "/image/3.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 3,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.452442547917,
+          0.522439992774133
+        ]
+      },
+      "properties" : {
+        "FID" : 3,
+        "No" : 4,
+        "Nama_Pemet" : "RSUD Arifin Ahmad (Jl. Diponegoro No.2)",
+        "X" : 101.452443,
+        "Y" : 0.52244000000000002,
+        "Foto_Dokum" : "/image/4.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 4,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.452485763011,
+          0.52377666428442904
+        ]
+      },
+      "properties" : {
+        "FID" : 4,
+        "No" : 5,
+        "Nama_Pemet" : "RSUD Arifin Ahmad 2 (Jl. Diponegoro No.2)",
+        "X" : 101.45248599999999,
+        "Y" : 0.52377700000000005,
+        "Foto_Dokum" : "/image/5.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 5,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.450133957094,
+          0.52520808923403695
+        ]
+      },
+      "properties" : {
+        "FID" : 5,
+        "No" : 6,
+        "Nama_Pemet" : "Gereja HKBP Pekanbaru (Jl. Hangtuah No.36)",
+        "X" : 101.45013400000001,
+        "Y" : 0.52520800000000001,
+        "Foto_Dokum" : "/image/6.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 6,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.455933079685,
+          0.49714056815172702
+        ]
+      },
+      "properties" : {
+        "FID" : 6,
+        "No" : 7,
+        "Nama_Pemet" : "RS Awal Bros Sudirman (Jl. Jend. Sudirman No.117)",
+        "X" : 101.455933,
+        "Y" : 0.497141,
+        "Foto_Dokum" : "/image/7.jpg",
+        "F6" : "Ulfa Damayanti",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 7,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.443437209173,
+          0.52110948082251796
+        ]
+      },
+      "properties" : {
+        "FID" : 7,
+        "No" : 8,
+        "Nama_Pemet" : "RS Awal Bros Ahmad Yani (Jl. Jend. Ahmad Yani No.73)",
+        "X" : 101.443437,
+        "Y" : 0.52110900000000004,
+        "Foto_Dokum" : "/image/8.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 8,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.45188995084899,
+          0.51356663918745804
+        ]
+      },
+      "properties" : {
+        "FID" : 8,
+        "No" : 9,
+        "Nama_Pemet" : "Lembaga Advokasi Wanita (Jl. Diponegoro No.36 A)",
+        "X" : 101.45189000000001,
+        "Y" : 0.513567,
+        "Foto_Dokum" : "/image/9.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 9,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.442276111022,
+          0.52759373737295601
+        ]
+      },
+      "properties" : {
+        "FID" : 9,
+        "No" : 10,
+        "Nama_Pemet" : "RS Santa Maria (Jl. Jend. Ahmad Yani No.68)",
+        "X" : 101.44227600000001,
+        "Y" : 0.52759400000000001,
+        "Foto_Dokum" : "/image/10.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 10,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.44316343550599,
+          0.52099381054878902
+        ]
+      },
+      "properties" : {
+        "FID" : 10,
+        "No" : 11,
+        "Nama_Pemet" : "Komando Resort Militer 031(Jl. Jend. Ahmad Yani 160)",
+        "X" : 101.443163,
+        "Y" : 0.52099399999999996,
+        "Foto_Dokum" : "/image/11.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 11,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.460302122013,
+          0.52554433878902695
+        ]
+      },
+      "properties" : {
+        "FID" : 11,
+        "No" : 12,
+        "Nama_Pemet" : "Jl. Indra Pahlawan 14-2",
+        "X" : 101.460302,
+        "Y" : 0.52554400000000001,
+        "Foto_Dokum" : "/image/12.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 12,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.44819649502701,
+          0.46471679768677099
+        ]
+      },
+      "properties" : {
+        "FID" : 12,
+        "No" : 13,
+        "Nama_Pemet" : "Bandara Internasional Sultan Syarif Kasim II Pekanbaru (Jl. Bandara SSK II)",
+        "X" : 101.448196,
+        "Y" : 0.46471699999999999,
+        "Foto_Dokum" : "/image/13.jpg",
+        "F6" : "naufal",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 13,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.434054851196,
+          0.52341645466652698
+        ]
+      },
+      "properties" : {
+        "FID" : 13,
+        "No" : 14,
+        "Nama_Pemet" : "Jl. Rajawali",
+        "X" : 101.434055,
+        "Y" : 0.52341599999999999,
+        "Foto_Dokum" : "/image/14.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 14,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42098563980799,
+          0.50098221773003204
+        ]
+      },
+      "properties" : {
+        "FID" : 14,
+        "No" : 15,
+        "Nama_Pemet" : "Living World",
+        "X" : 101.420986,
+        "Y" : 0.50098200000000004,
+        "Foto_Dokum" : "/image/15.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 15,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.41246258172499,
+          0.49975453725736402
+        ]
+      },
+      "properties" : {
+        "FID" : 15,
+        "No" : 16,
+        "Nama_Pemet" : "RS Hermina",
+        "X" : 101.412463,
+        "Y" : 0.499755,
+        "Foto_Dokum" : "/image/16.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 16,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.43750981101201,
+          0.50647377598221899
+        ]
+      },
+      "properties" : {
+        "FID" : 16,
+        "No" : 17,
+        "Nama_Pemet" : "Jl. Nangka",
+        "X" : 101.43751,
+        "Y" : 0.50647399999999998,
+        "Foto_Dokum" : "/image/17.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 17,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.443442869413,
+          0.52054623529217003
+        ]
+      },
+      "properties" : {
+        "FID" : 17,
+        "No" : 18,
+        "Nama_Pemet" : "Bengkel Lapangan 1/4-1 Pekanbaru",
+        "X" : 101.443443,
+        "Y" : 0.52054599999999995,
+        "Foto_Dokum" : "/image/18.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 18,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.434799934333,
+          0.55967298383200104
+        ]
+      },
+      "properties" : {
+        "FID" : 18,
+        "No" : 19,
+        "Nama_Pemet" : "Jl. Kayangan, Meranti Pendek",
+        "X" : 101.4348,
+        "Y" : 0.55967299999999998,
+        "Foto_Dokum" : "/image/19.jpg",
+        "F6" : "alda kurnia",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 19,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.444959893654,
+          0.56079072134715202
+        ]
+      },
+      "properties" : {
+        "FID" : 19,
+        "No" : 20,
+        "Nama_Pemet" : "Jl. Kayangan, Limbungan",
+        "X" : 101.44495999999999,
+        "Y" : 0.56079100000000004,
+        "Foto_Dokum" : "/image/20.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 20,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.435082590151,
+          0.559668001272426
+        ]
+      },
+      "properties" : {
+        "FID" : 20,
+        "No" : 21,
+        "Nama_Pemet" : " Jl. Kayangan, Ponsel",
+        "X" : 101.43508300000001,
+        "Y" : 0.55966800000000005,
+        "Foto_Dokum" : "/image/21.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 21,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.420489476049,
+          0.56957131034489805
+        ]
+      },
+      "properties" : {
+        "FID" : 21,
+        "No" : 22,
+        "Nama_Pemet" : "Jl. Kartika Sari",
+        "X" : 101.420489,
+        "Y" : 0.56957100000000005,
+        "Foto_Dokum" : "/image/22.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 22,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.44507235360901,
+          0.56064021554163801
+        ]
+      },
+      "properties" : {
+        "FID" : 22,
+        "No" : 23,
+        "Nama_Pemet" : "Jl. Kayangan, SDN 55",
+        "X" : 101.445072,
+        "Y" : 0.56064000000000003,
+        "Foto_Dokum" : "/image/23.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 23,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.42803406941501,
+          0.56926815439811496
+        ]
+      },
+      "properties" : {
+        "FID" : 23,
+        "No" : 24,
+        "Nama_Pemet" : "Jl. Umban Sari",
+        "X" : 101.428034,
+        "Y" : 0.569268,
+        "Foto_Dokum" : "/image/24.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 24,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.437910908551,
+          0.50671462573262305
+        ]
+      },
+      "properties" : {
+        "FID" : 24,
+        "No" : 25,
+        "Nama_Pemet" : "Es Coklat Maslino Nangka",
+        "X" : 101.437911,
+        "Y" : 0.50671500000000003,
+        "Foto_Dokum" : "/image/25.jpg",
+        "F6" : "dapa",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 25,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.447374259532,
+          0.52876119453430503
+        ]
+      },
+      "properties" : {
+        "FID" : 25,
+        "No" : 26,
+        "Nama_Pemet" : "Ramayana Sudirman",
+        "X" : 101.447374,
+        "Y" : 0.52876100000000004,
+        "Foto_Dokum" : "/image/26.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 26,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.433050466898,
+          0.48687964209896101
+        ]
+      },
+      "properties" : {
+        "FID" : 26,
+        "No" : 27,
+        "Nama_Pemet" : "TK Negeri Pembina 1 (Jl. Sarwo Edhi)",
+        "X" : 101.43304999999999,
+        "Y" : 0.48687999999999998,
+        "Foto_Dokum" : "/image/27.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 27,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.433178272296,
+          0.48685967577010397
+        ]
+      },
+      "properties" : {
+        "FID" : 27,
+        "No" : 28,
+        "Nama_Pemet" : "TK Negeri Pembina 2",
+        "X" : 101.433178,
+        "Y" : 0.48686000000000001,
+        "Foto_Dokum" : "/image/28.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 28,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.44293626316799,
+          0.53685203112754099
+        ]
+      },
+      "properties" : {
+        "FID" : 28,
+        "No" : 29,
+        "Nama_Pemet" : "Jl. Senapelan",
+        "X" : 101.442936,
+        "Y" : 0.536852,
+        "Foto_Dokum" : "/image/29.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 29,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.446670694049,
+          0.53230099104505302
+        ]
+      },
+      "properties" : {
+        "FID" : 29,
+        "No" : 30,
+        "Nama_Pemet" : "Central Bangunan Jl. M Yamin",
+        "X" : 101.44667099999999,
+        "Y" : 0.53230100000000002,
+        "Foto_Dokum" : "/image/30.jpg",
+        "F6" : " ",
+        "F7" : " ",
+        "F8" : " "
+      }
+    }
+  ]
+}
