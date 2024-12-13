@@ -30,6 +30,7 @@ const pekanbaru = new VectorLayer({
     url: 'data/BatasPekanbaruJSON.json'
   })
 });
+
 // end.
 // Untuk menampilkan titik banjir dan icon
 
