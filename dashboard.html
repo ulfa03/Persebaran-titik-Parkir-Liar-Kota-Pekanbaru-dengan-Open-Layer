@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+</head>
+<body class="bg-white text-gray-900">
+     <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <div class="flex items-center">
+                <img alt="LifeSure logo" class="mr-2" height="40" src="/icon/ss mobil.jpeg" width="40"/>
+                <span class="text-2xl font-bold text-blue-600">Titik parkir liar</span>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a class="text-gray-600 hover:text-blue-600" href="index.html">HOME</a>
+                <a class="text-gray-600 hover:text-blue-600" href="dashboard.html">DASHBOARD</a>
+                <a class="text-gray-600 hover:text-blue-600" href="peta.html">MAP</a>
+                <a class="text-gray-600 hover:text-blue-600" href="about.html">ABOUT US</a>
+            </nav>
+        </div>
+    </header>
+    <div class="flex">
+        <!-- Main Content -->
+        <div class="flex-1 p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-2xl font-bold">Dashboard Persebaran Parkir Liar</h1>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                <div class="bg-gray-100 p-4 rounded shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-500">Jumlah Semua Titik Parkir Liar</span>
+                        <i class="fas fa-ellipsis-h text-gray-500"></i>
+                    </div>
+                    <div class="text-2xl font-bold">30</div>
+                    <div class="text-green-600">Tersebar di Kota Pekanbaru</div>
+                </div>
+
+                <div class="bg-gray-100 p-4 rounded shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-500">Jumlah Terbanyak</span>
+                        <i class="fas fa-ellipsis-h text-gray-500"></i>
+                    </div>
+                    <div class="text-2xl font-bold">6</div>
+                    <div class="text-red-600">Kecamatan Tampan</div>
+                </div>
+
+                <div class="bg-gray-100 p-4 rounded shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-500">Jumlah Paling Sedikit</span>
+                        <i class="fas fa-ellipsis-h text-gray-500"></i>
+                    </div>
+                    <div class="text-2xl font-bold">1</div>
+                    <div class="text-green-600">Kecamatan Rumbai</div>
+                </div>
+
+                <div class="bg-gray-100 p-4 rounded shadow">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-500">Average Revenue</span>
+                        <i class="fas fa-ellipsis-h text-gray-500"></i>
+                    </div>
+                    <div class="text-2xl font-bold">2.3K</div>
+                    <div class="text-green-600">11.3% <i class="fas fa-arrow-up"></i></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <div class="bg-gray-100 p-4 rounded shadow">
+                    <div class="flex justify-between items-center mb-4">
+                        <span>Daftar Kecamatan Kota Pekanbaru</span>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between">
+                            <span class="text-purple-600">Organic</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-blue-600">Social</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-cyan-600">Direct</span>
+                            <span>50%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 p-4 rounded shadow">
+                    <div class="flex justify-between items-center mb-4">
+                        <span>Persebaran Parkir Liar Kota Pekanbaru</span>
+                        <div class="flex items-center space-x-2">
+                            <span>Jan 2024</span>
+                            <i class="fas fa-calendar-alt text-gray-500"></i>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-bold mb-4">Perkecamatan</div>
+                    <div class="flex justify-center items-center">
+                        <img
+                            alt="Bar graph showing revenue by customer type"
+                            height="200"
+                            src="https://storage.googleapis.com/a1aa/image/NSjYrB2KPSpqKtWUV6LI07cfafLkzG3Y0exKvMV4FT6ueIrPB.jpg"
+                            width="300"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
