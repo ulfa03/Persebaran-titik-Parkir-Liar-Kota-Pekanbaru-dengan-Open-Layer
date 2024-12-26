@@ -9,13 +9,15 @@ import GeoJSON from 'ol/format/GeoJSON.js';
 import { fromLonLat } from 'ol/proj.js';
 import Overlay from 'ol/Overlay.js';
 import { Fill, Stroke, Text } from 'ol/style';
+import Feature from 'ol/Feature';
+import Point from 'ol/geom/Point';
 
 function getColorForId(fid) {
-  const colors = ['#006400', '#00008b', '#b03060', '#ff4500', '#ffd700','#7fff00','#00ffff','#ff00ff','#6495ed','#ffdab9','#ff0000','#8b4513'];
+  const colors = [
+    '#556B2F', '#5F9EA0', '#ff4500', '#FF8C00',
+    '#FFD700', '#3CB371', '#b03060', '#FF1493', '#4B0082', '#00008b', '#800080', '#708090'];
   return colors[fid % colors.length];
 }
-
-
 
 // Untuk menampilkan polygon Riau dengan data .json
 const pekanbaru = new VectorLayer({
@@ -24,7 +26,7 @@ const pekanbaru = new VectorLayer({
     format: new GeoJSON(),
     url: 'data/BatasPekanbaruJSON.json'
   }),
-  style: function(feature) {
+  style: function (feature) {
     const fid = feature.getId();
     return new Style({
       fill: new Fill({
@@ -49,12 +51,10 @@ const pekanbaru = new VectorLayer({
   },
 });
 
-// Untuk menampilkan titik banjir dan icon
+const parkirSource = new VectorSource();
+
 const parkir = new VectorLayer({
-  source: new VectorSource({
-    format: new GeoJSON(),
-    url: 'data/data_parkirConvert.json'
-  }),
+  source: parkirSource,
   style: new Style({
     image: new Icon({
       anchor: [0.5, 46],
@@ -74,6 +74,31 @@ const popup = new Overlay({
   offset: [0, -15]
 });
 
+async function fetchParkirData() {
+  try {
+    const response = await fetch('http://localhost:3000/api/parkir');
+    const data = await response.json();
+    console.log('Data from API:', data);
+    
+    parkirSource.clear();
+    
+    data.forEach(point => {
+      const feature = new Feature({
+        geometry: new Point(fromLonLat([point.longitude, point.latitude])),
+        Nama_Pemet: point.nama_pemet,
+        Foto_Dokum: point.foto_dokum,
+        visible: true
+      });
+      
+      parkirSource.addFeature(feature);
+    });
+  } catch (error) {
+    console.error('Error fetching parking data:', error);
+  }
+}
+
+fetchParkirData();
+
 const map = new Map({
   target: 'map',
   overlays: [popup],
@@ -88,11 +113,77 @@ const map = new Map({
   })
 });
 
+const kecamatanMapping = {
+  'rumbai': ['rumbai'],
+  'rumbaipesisir': ['rumbaipesisir'],
+  'payungsekaki': ['payungsekaki'],
+  'senapelan': ['senapelan'],
+  'pekanbarukota': ['pekanbarukota'],
+  'limapuluh': ['limapuluh', '50'],
+  'sukajadi': ['sukajadi'],
+  'sail': ['sail'],
+  'tenayanraya': ['tenayan raya'],
+  'bukitraya': ['bukitraya'],
+  'marpoyan': ['marpoyandamai'],
+  'tampan': ['tampan'],
+};
+
+function determineKecamatan(feature) {
+  const address = feature.get('Nama_Pemet').toLowerCase();
+
+  for (const [kecamatan, keywords] of Object.entries(kecamatanMapping)) {
+    if (keywords.some(keyword => address.includes(keyword))) {
+      return kecamatan;
+    }
+  }
+
+  return null;
+}
+
+function filterPoints() {
+  const selectedKecamatan = Array.from(document.querySelectorAll('#filter-section input:checked'))
+    .map(checkbox => checkbox.id);
+
+  parkirSource.getFeatures().forEach(feature => {
+    const featureKecamatan = determineKecamatan(feature);
+
+    if (featureKecamatan && selectedKecamatan.includes(featureKecamatan)) {
+      feature.set('visible', true);
+    } else {
+      feature.set('visible', false);
+    }
+  });
+
+  parkir.setStyle(function (feature) {
+    if (feature.get('visible') === false) {
+      return null; 
+    }
+
+    return new Style({
+      image: new Icon({
+        anchor: [0.5, 46],
+        anchorXUnits: 'flaticon',
+        anchorYUnits: 'pixels',
+        src: 'icon/parkir.png',
+        width: 32,
+        height: 32
+      })
+    });
+  });
+}
+
+document.querySelectorAll('#filter-section input').forEach(checkbox => {
+  checkbox.addEventListener('change', filterPoints);
+});
+
+filterPoints();
+
 map.on('singleclick', function (evt) {
   const feature = map.forEachFeatureAtPixel(evt.pixel, function (feat) {
-    return feat;
+    return feat.get('visible') !== false ? feat : null;
   });
-  if (feature.get('Nama_Pemet') != undefined) {
+
+  if (feature && feature.get('Nama_Pemet') !== undefined) {
     const coordinates = feature.getGeometry().getCoordinates();
     const content = '<h3>Nama Titik:</h3>' + '<p>' + feature.get('Nama_Pemet') + '</p><br>' + '<img src="' + feature.get('Foto_Dokum') + '"></img>';
     document.getElementById('popup-content').innerHTML = content;
@@ -115,8 +206,9 @@ let highlight;
 
 const highlightFeature = function (pixel) {
   const feature = map.forEachFeatureAtPixel(pixel, function (feature) {
-    return feature;
+    return feature.get('visible') !== false ? feature : null;
   });
+
   if (feature !== highlight) {
     if (highlight) {
       featureOverlay.getSource().removeFeature(highlight);
@@ -130,7 +222,7 @@ const highlightFeature = function (pixel) {
 
 const displayFeatureInfo = function (pixel) {
   const feature = map.forEachFeatureAtPixel(pixel, function (feat) {
-    return feat;
+    return feat.get('visible') !== false ? feat : null;
   });
   const info = document.getElementById('info');
   if (feature) {
@@ -148,65 +240,3 @@ map.on('pointermove', function (evt) {
   highlightFeature(pixel);
   displayFeatureInfo(pixel);
 });
-
-const rumbaiCheckbox = document.getElementById('rumbai');
-const rumbaiPesisirCheckbox = document.getElementById('rumbaipesisir');
-const senapelanCheckbox = document.getElementById('senapelan');
-const sukajadiCheckbox = document.getElementById('sukajadi');
-const tampanCheckbox = document.getElementById('tampan');
-const kotaCheckbox = document.getElementById('kota');
-const bukitRayaCheckbox = document.getElementById('bukitraya');
-const marpoyanDamaiCheckbox = document.getElementById('marpoyan');
-const sailCheckbox = document.getElementById('sail');
-const payungsekakiCheckbox = document.getElementById('payungsekaki');
-const limapuluhCheckbox = document.getElementById('limapuluh');
-const tenayanRayaCheckbox = document.getElementById('tenayanraya');
-
-rumbaiCheckbox.addEventListener('change', function () {
-
-});
-
-rumbaiPesisirCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer rumbai pesisir
-});
-
-senapelanCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer senapelan
-});
-
-sukajadiCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer sukajadi
-});
-
-tampanCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer tampan
-});
-
-kotaCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer kota
-});
-
-bukitRayaCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer bukit raya
-});
-
-marpoyanDamaiCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer marpoyan damai
-});
-
-sailCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer sail
-});
-
-payungsekakiCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer payungsekaki
-});
-
-limapuluhCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer limapuluh
-});
-
-tenayanRayaCheckbox.addEventListener('change', function () {
-  // tambahkan kode untuk menampilkan atau menyembunyikan layer tenayan raya
-});
-

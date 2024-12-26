@@ -14,7 +14,7 @@
       "properties" : {
         "FID" : 0,
         "No" : 1,
-        "Nama_Pemet" : "Kantor Telkom (Gd, Jl. Jend. Sudirman No.199)",
+        "Nama_Pemet" : "Jl. Jend. Sudirman No.199, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28111 (PEKANBARUKOTA)",
         "X" : 101.448339,
         "Y" : 0.52526899999999999,
         "Foto_Dokum" : "/image/1.jpg",
@@ -36,7 +36,7 @@
       "properties" : {
         "FID" : 1,
         "No" : 2,
-        "Nama_Pemet" : "SMAN 1 Pekanbaru (Jl. Sultan Syarif Qasim No.159)",
+        "Nama_Pemet" : "Jl. Sultan Syarif Qasim No.159, Rintis, Kec. Lima Puluh, Kota Pekanbaru, Riau 28156 (LIMAPULUH)",
         "X" : 101.453745,
         "Y" : 0.52577600000000002,
         "Foto_Dokum" : "/image/2.jpg",
@@ -58,7 +58,7 @@
       "properties" : {
         "FID" : 2,
         "No" : 3,
-        "Nama_Pemet" : "Fakultas Kedokteran Unri (Jl. Diponegoro No.1)",
+        "Nama_Pemet" : "Jl. Diponegoro No.1, Suka Mulia, Kec. Sail, Kota Pekanbaru, Riau 28133 (SAIL)",
         "X" : 101.45269,
         "Y" : 0.52459999999999996,
         "Foto_Dokum" : "/image/3.jpg",
@@ -80,7 +80,7 @@
       "properties" : {
         "FID" : 3,
         "No" : 4,
-        "Nama_Pemet" : "RSUD Arifin Ahmad (Jl. Diponegoro No.2)",
+        "Nama_Pemet" : "Jl. Diponegoro No.2, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156 (PEKANBARUKOTA)",
         "X" : 101.452443,
         "Y" : 0.52244000000000002,
         "Foto_Dokum" : "/image/4.jpg",
@@ -102,7 +102,7 @@
       "properties" : {
         "FID" : 4,
         "No" : 5,
-        "Nama_Pemet" : "RSUD Arifin Ahmad 2 (Jl. Diponegoro No.2)",
+        "Nama_Pemet" : "Jl. Diponegoro No.2, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156 (PEKANBARUKOTA)",
         "X" : 101.45248599999999,
         "Y" : 0.52377700000000005,
         "Foto_Dokum" : "/image/5.jpg",
@@ -124,7 +124,7 @@
       "properties" : {
         "FID" : 5,
         "No" : 6,
-        "Nama_Pemet" : "Gereja HKBP Pekanbaru (Jl. Hangtuah No.36)",
+        "Nama_Pemet" : "Jl. Hangtuah No.36, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156 (PEKANBARUKOTA) ",
         "X" : 101.45013400000001,
         "Y" : 0.52520800000000001,
         "Foto_Dokum" : "/image/6.jpg",
@@ -146,7 +146,7 @@
       "properties" : {
         "FID" : 6,
         "No" : 7,
-        "Nama_Pemet" : "RS Awal Bros Sudirman (Jl. Jend. Sudirman No.117)",
+        "Nama_Pemet" : "Jl. Jend. Sudirman No.117, Tengkerang Sel., Kec. Bukit Raya, Kota Pekanbaru, Riau 28282 (BUKITRAYA)",
         "X" : 101.455933,
         "Y" : 0.497141,
         "Foto_Dokum" : "/image/7.jpg",
@@ -168,7 +168,7 @@
       "properties" : {
         "FID" : 7,
         "No" : 8,
-        "Nama_Pemet" : "RS Awal Bros Ahmad Yani (Jl. Jend. Ahmad Yani No.73)",
+        "Nama_Pemet" : "Jl. Jend. Ahmad Yani No.73, Tanah Datar, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156 (PEKANBARUKOTA)",
         "X" : 101.443437,
         "Y" : 0.52110900000000004,
         "Foto_Dokum" : "/image/8.jpg",
@@ -190,7 +190,7 @@
       "properties" : {
         "FID" : 8,
         "No" : 9,
-        "Nama_Pemet" : "Lembaga Advokasi Wanita (Jl. Diponegoro No.36 A)",
+        "Nama_Pemet" : "Jl. Diponegoro, Suka Mulia, Kec. Sail, Kota Pekanbaru, Riau 28127 (SAIL)",
         "X" : 101.45189000000001,
         "Y" : 0.513567,
         "Foto_Dokum" : "/image/9.jpg",
@@ -212,7 +212,7 @@
       "properties" : {
         "FID" : 9,
         "No" : 10,
-        "Nama_Pemet" : "RS Santa Maria (Jl. Jend. Ahmad Yani No.68)",
+        "Nama_Pemet" : "Jl. Jend. Ahmad Yani No.68, Kec. Sukajadi, Kota Pekanbaru, Riau 28127 (SUKAJADI)",
         "X" : 101.44227600000001,
         "Y" : 0.52759400000000001,
         "Foto_Dokum" : "/image/10.jpg",
@@ -234,7 +234,7 @@
       "properties" : {
         "FID" : 10,
         "No" : 11,
-        "Nama_Pemet" : "Komando Resort Militer 031(Jl. Jend. Ahmad Yani 160)",
+        "Nama_Pemet" : "Jln. Ahmad Yani No. 160, Kec. Pekanbaru Kota, Pekanbaru, Riau 28156 (PEKANBARUKOTA)",
         "X" : 101.443163,
         "Y" : 0.52099399999999996,
         "Foto_Dokum" : "/image/11.jpg",
@@ -256,7 +256,7 @@
       "properties" : {
         "FID" : 11,
         "No" : 12,
-        "Nama_Pemet" : "Jl. Indra Pahlawan 14-2",
+        "Nama_Pemet" : "Jl. Indra Pahlawan 14-2, Kec. Lima Puluh, Pekanbaru, Riau 28114 (LIMAPULUH)",
         "X" : 101.460302,
         "Y" : 0.52554400000000001,
         "Foto_Dokum" : "/image/12.jpg",
@@ -278,7 +278,7 @@
       "properties" : {
         "FID" : 12,
         "No" : 13,
-        "Nama_Pemet" : "Bandara Internasional Sultan Syarif Kasim II Pekanbaru (Jl. Bandara SSK II)",
+        "Nama_Pemet" : "Jl. Bandara SSK II, Perhentian Marpoyan, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28288 (MARPOYANDAMAI)",
         "X" : 101.448196,
         "Y" : 0.46471699999999999,
         "Foto_Dokum" : "/image/13.jpg",
@@ -300,7 +300,7 @@
       "properties" : {
         "FID" : 13,
         "No" : 14,
-        "Nama_Pemet" : "Jl. Rajawali",
+        "Nama_Pemet" : "Jl. Rajawali, Kec. Sukajadi, Kota Pekanbaru, Riau 28127 (SUKAJADI)",
         "X" : 101.434055,
         "Y" : 0.52341599999999999,
         "Foto_Dokum" : "/image/14.jpg",
@@ -322,7 +322,7 @@
       "properties" : {
         "FID" : 14,
         "No" : 15,
-        "Nama_Pemet" : "Living World",
+        "Nama_Pemet" : "Jl. Soekarno-Hatta, Tengkerang Bar, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28292 (MARPOYANDAMAI)",
         "X" : 101.420986,
         "Y" : 0.50098200000000004,
         "Foto_Dokum" : "/image/15.jpg",
@@ -344,7 +344,7 @@
       "properties" : {
         "FID" : 15,
         "No" : 16,
-        "Nama_Pemet" : "RS Hermina",
+        "Nama_Pemet" : "Jl. Tuanku Tambusai, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292 (TAMPAN)",
         "X" : 101.412463,
         "Y" : 0.499755,
         "Foto_Dokum" : "/image/16.jpg",
@@ -366,7 +366,7 @@
       "properties" : {
         "FID" : 16,
         "No" : 17,
-        "Nama_Pemet" : "Jl. Nangka",
+        "Nama_Pemet" : "Jl. Nangka, Kec.Marpoyan Damai, Kota Pekanbaru, Riau 28128 (MARPOYANDAMAI)",
         "X" : 101.43751,
         "Y" : 0.50647399999999998,
         "Foto_Dokum" : "/image/17.jpg",
@@ -388,7 +388,7 @@
       "properties" : {
         "FID" : 17,
         "No" : 18,
-        "Nama_Pemet" : "Bengkel Lapangan 1/4-1 Pekanbaru",
+        "Nama_Pemet" : "Jl. Jend. Ahmad Yani No.162, Tanah Datar, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156 (PEKANBARUKOTA)",
         "X" : 101.443443,
         "Y" : 0.52054599999999995,
         "Foto_Dokum" : "/image/18.jpg",
@@ -410,7 +410,7 @@
       "properties" : {
         "FID" : 18,
         "No" : 19,
-        "Nama_Pemet" : "Jl. Kayangan, Meranti Pendek",
+        "Nama_Pemet" : "Jl. Kayangan, Meranti Pandak, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28261 (RUMBAIPESISIR)",
         "X" : 101.4348,
         "Y" : 0.55967299999999998,
         "Foto_Dokum" : "/image/19.jpg",
@@ -432,7 +432,7 @@
       "properties" : {
         "FID" : 19,
         "No" : 20,
-        "Nama_Pemet" : "Jl. Kayangan, Limbungan",
+        "Nama_Pemet" : "Jl. Kayangan, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28266 (RUMBAIPESISIR)",
         "X" : 101.44495999999999,
         "Y" : 0.56079100000000004,
         "Foto_Dokum" : "/image/20.jpg",
@@ -454,7 +454,7 @@
       "properties" : {
         "FID" : 20,
         "No" : 21,
-        "Nama_Pemet" : " Jl. Kayangan, Ponsel",
+        "Nama_Pemet" : " Jl. Kayangan No.Kelurahan, Meranti Pandak, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28266 (RUMBAIPESISIR)",
         "X" : 101.43508300000001,
         "Y" : 0.55966800000000005,
         "Foto_Dokum" : "/image/21.jpg",
@@ -476,7 +476,7 @@
       "properties" : {
         "FID" : 21,
         "No" : 22,
-        "Nama_Pemet" : "Jl. Kartika Sari",
+        "Nama_Pemet" : "Jl. Kartika Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266 (RUMBAI)",
         "X" : 101.420489,
         "Y" : 0.56957100000000005,
         "Foto_Dokum" : "/image/22.jpg",
@@ -498,7 +498,7 @@
       "properties" : {
         "FID" : 22,
         "No" : 23,
-        "Nama_Pemet" : "Jl. Kayangan, SDN 55",
+        "Nama_Pemet" : "Jl. Kayangan No.114, Meranti Pandak, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28266 (RUMBAIPESISIR)",
         "X" : 101.445072,
         "Y" : 0.56064000000000003,
         "Foto_Dokum" : "/image/23.jpg",
@@ -520,7 +520,7 @@
       "properties" : {
         "FID" : 23,
         "No" : 24,
-        "Nama_Pemet" : "Jl. Umban Sari",
+        "Nama_Pemet" : "Jl. Umban Sari, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266 (RUMBAI)",
         "X" : 101.428034,
         "Y" : 0.569268,
         "Foto_Dokum" : "/image/24.jpg",
@@ -542,7 +542,7 @@
       "properties" : {
         "FID" : 24,
         "No" : 25,
-        "Nama_Pemet" : "Es Coklat Maslino Nangka",
+        "Nama_Pemet" : "Jl. Nangka, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122 (SUKAJADI)",
         "X" : 101.437911,
         "Y" : 0.50671500000000003,
         "Foto_Dokum" : "/image/25.jpg",
@@ -564,7 +564,7 @@
       "properties" : {
         "FID" : 25,
         "No" : 26,
-        "Nama_Pemet" : "Ramayana Sudirman",
+        "Nama_Pemet" : "Jl. Jend. Sudirman No.1, Sukaramai, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156 (PEKANBARUKOTA)",
         "X" : 101.447374,
         "Y" : 0.52876100000000004,
         "Foto_Dokum" : "/image/26.jpg",
@@ -586,9 +586,9 @@
       "properties" : {
         "FID" : 26,
         "No" : 27,
-        "Nama_Pemet" : "TK Negeri Pembina 1 (Jl. Sarwo Edhi)",
-        "X" : 101.43304999999999,
-        "Y" : 0.48687999999999998,
+        "Nama_Pemet" : "Jl. Sarwo Edhi, Suka Mulia, Kec. Sail, Kota Pekanbaru, Riau 28156 (SAIL)",
+        "X" : 101.4550708378964,
+        "Y" : 0.5235711807865742,
         "Foto_Dokum" : "/image/27.jpg",
         "F6" : " ",
         "F7" : " ",
@@ -601,16 +601,16 @@
       "geometry" : {
         "type" : "Point",
         "coordinates" : [
-          101.433178272296,
-          0.48685967577010397
+          101.41239127813252,
+          0.4994355680646595
         ]
       },
       "properties" : {
         "FID" : 27,
         "No" : 28,
-        "Nama_Pemet" : "TK Negeri Pembina 2",
-        "X" : 101.433178,
-        "Y" : 0.48686000000000001,
+        "Nama_Pemet" : "Jl. Komp. Damai Langgeng No.6, Sidomulyo Bar., Kec. Tampan, Kota Pekanbaru, Riau 28294 (TAMPAN)",
+        "X" : 101.41239127813252,
+        "Y" : 0.4994355680646695,
         "Foto_Dokum" : "/image/28.jpg",
         "F6" : " ",
         "F7" : " ",
@@ -630,7 +630,7 @@
       "properties" : {
         "FID" : 28,
         "No" : 29,
-        "Nama_Pemet" : "Jl. Senapelan",
+        "Nama_Pemet" : "Jl. Senapelan, Kec. Senapelan, Pekanbaru Kota, Riau 28155 (SENAPELAN)",
         "X" : 101.442936,
         "Y" : 0.536852,
         "Foto_Dokum" : "/image/29.jpg",
@@ -652,7 +652,7 @@
       "properties" : {
         "FID" : 29,
         "No" : 30,
-        "Nama_Pemet" : "Central Bangunan Jl. M Yamin",
+        "Nama_Pemet" : "Jl. Dr. Leimena No.76, Sago, Kec. Senapelan, Kota Pekanbaru, Riau 28155 (SENAPELAN)",
         "X" : 101.44667099999999,
         "Y" : 0.53230100000000002,
         "Foto_Dokum" : "/image/30.jpg",

@@ -3,70 +3,84 @@
 html, body {
   margin: 0;
   height: 100%;
+  width: 100%;
 }
+
 #map {
   position: absolute;
-  top: 0;
+  top: 60px; 
   bottom: 0;
   width: 100%;
+  z-index: 1;
 }
 
 .ol-popup {
 	position: absolute;
 	background-color: white;
-	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+	box-shadow: 0 1px 4px rgba(0,0,0,0.2);
 	padding: 15px;
 	border-radius: 10px;
 	border: 1px solid #cccccc;
 	bottom: 12px;
 	left: -50px;
 	min-width: 280px;
-}
-.ol-popup:after,
-.ol-popup:before {
-	top: 100%;
-	border: solid transparent;
-	content: " ";
-	height: 0;
-	width: 0;
-	position: absolute;
-	pointer-events: none;
-}
-.ol-popup:after {
-	border-top-color: white;
-	border-width: 10px;
-	left: 48px;
-	margin-left: -10px;
-}
-.ol-popup:before {
-	border-top-color: #cccccc;
-	border-width: 11px;
-	left: 48px;
-	margin-left: -11px;
-}
-.ol-popup-closer {
+  }
+  
+  .ol-popup-closer {
 	text-decoration: none;
 	position: absolute;
 	top: 2px;
 	right: 8px;
-}
-.ol-popup-closer:after {
+  }
+  
+  .ol-popup-closer:after {
 	content: "✖";
-}
+  }
+  
+  .popup-content {
+	max-width: 100%;
+	overflow: auto;
+  }
+  
+  .popup-content img {
+	max-width: 100%;
+	height: auto;
+  }
 
-/* Styling untuk overlay checkbox */
 .overlay-container {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    background-color: rgba(255, 255, 255, 0.8);
-    padding: 10px;
-    border-radius: 5px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: fixed; 
+  top: 70px; 
+  right: 10px;
+  background-color: rgba(255, 255, 255, 0.9); 
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 1000; 
+  max-height: calc(100vh - 80px);
+  overflow-y: auto; 
 }
 
 .overlay-container label {
-    display: block;
-    margin-bottom: 5px;
+  display: block;
+  margin-bottom: 8px;
+  padding: 4px;
+  cursor: pointer;
 }
 
+.overlay-container label:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-radius: 3px;
+}
+
+.overlay-container h5 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+#info {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
