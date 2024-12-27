@@ -84,9 +84,9 @@ async function fetchParkirData() {
     
     data.forEach(point => {
       const feature = new Feature({
-        geometry: new Point(fromLonLat([point.longitude, point.latitude])),
-        Nama_Pemet: point.nama_pemet,
-        Foto_Dokum: point.foto_dokum,
+        geometry: new Point(fromLonLat([point.x, point.y])), 
+        Nama_Pemet: point.nama_pemet, 
+        Foto_Dokum: point.foto_dokum, 
         visible: true
       });
       
@@ -96,6 +96,7 @@ async function fetchParkirData() {
     console.error('Error fetching parking data:', error);
   }
 }
+
 
 fetchParkirData();
 

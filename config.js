@@ -8,17 +8,16 @@ const connection = mysql.createConnection({
     database: 'parkir_liar' 
 });
 
-const jsonData = JSON.parse(fs.readFileSync('./data/data.json', 'utf8'));
+const jsonData = JSON.parse(fs.readFileSync('./data/data_parkirConvert.json', 'utf8'));
 jsonData.features.forEach((feature) => {
     const { FID, No, Nama_Pemet, X, Y, Foto_Dokum, F6, F7, F8 } = feature.properties;
-    const [longitude, latitude] = feature.geometry.coordinates;
 
     const query = `
-        INSERT INTO lokasi (fid, no, nama_pemet, x, y, foto_dokum, f6, f7, f8, geom)
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, POINT(?, ?))
+        INSERT INTO parkir_liar (fid, no, nama_pemet, x, y, foto_dokum, f6, f7, f8)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
     `;
 
-    connection.query(query, [FID, No, Nama_Pemet, X, Y, Foto_Dokum, F6, F7, F8, longitude, latitude], (err, results) => {
+    connection.query(query, [FID, No, Nama_Pemet, X, Y, Foto_Dokum, F6, F7, F8], (err, results) => {
         if (err) {
             console.error('Gagal menyimpan data:', err.message);
         } else {
