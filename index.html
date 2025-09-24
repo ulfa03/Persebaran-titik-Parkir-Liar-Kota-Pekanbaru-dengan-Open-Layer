@@ -1,29 +1,157 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>landing-page</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titik Parkir Liar</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .form-input-transition {
+            transition: all 0.3s ease;
+        }
+
+        .form-input-transition:focus {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .shimmer {
+            background: linear-gradient(90deg,
+                    rgba(255, 255, 255, 0) 0%,
+                    rgba(255, 255, 255, 0.2) 50%,
+                    rgba(255, 255, 255, 0) 100%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
+        }
+
+        .nav-link {
+            position: relative;
+            text-decoration: none;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+    </style>
 </head>
 
-<body class="font-sans">
-    <!-- Header -->
-    <header class="bg-white shadow-md">
+<body class="animated-gradient min-h-screen">
+    <header class="glass-effect sticky top-0 z-50 shadow-lg">
         <div class="container mx-auto flex justify-between items-center py-4 px-6">
             <div class="flex items-center">
-                <img alt="LifeSure logo" class="mr-2" height="40" src="/icon/ss mobil.jpeg" width="40" />
-                <span class="text-2xl font-bold text-blue-600">Titik Parkir Liar</span>
+                <img alt="Logo"
+                    class="mr-2 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 floating"
+                    height="40" src="/icon/ss mobil.jpeg" width="40" />
+                <span
+                    class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400">
+                    Titik Parkir Liar
+                </span>
             </div>
-            <nav class="hidden md:flex space-x-6">
-                <a class="text-gray-600 hover:text-blue-600" href="index.html"><strong>HOME</strong></a>
-                <a class="text-gray-600 hover:text-blue-600" href="peta.html"><strong>MAP</strong></a>
-                <a class="text-gray-600 hover:text-blue-600" href="about.html"><strong>ABOUT US</strong></a>
-                <a class="text-gray-600 hover:text-blue-600" href="insert.html"><strong>ADD-DATA</strong></a>
+            <nav class="hidden md:flex space-x-8">
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="index.html">
+                    <strong>HOME</strong>
+                </a>
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="peta.html">
+                    <strong>MAP</strong>
+                </a>
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="about.html">
+                    <strong>ABOUT US</strong>
+                </a>
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="insert.html">
+                    <strong>ADD-DATA</strong>
+                </a>
             </nav>
         </div>
     </header>
+
     <!-- Hero Section -->
     <section class="bg-blue-700 text-white py-20">
         <div class="container mx-auto flex flex-col md:flex-row items-center">

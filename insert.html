@@ -1,77 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Titik Parkir Liar</title>
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .form-input-transition {
+            transition: all 0.3s ease;
+        }
+
+        .form-input-transition:focus {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .shimmer {
+            background: linear-gradient(90deg,
+                    rgba(255, 255, 255, 0) 0%,
+                    rgba(255, 255, 255, 0.2) 50%,
+                    rgba(255, 255, 255, 0) 100%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -200% 0;
+            }
+
+            100% {
+                background-position: 200% 0;
+            }
+        }
+
+        .nav-link {
+            position: relative;
+            text-decoration: none;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+    </style>
 </head>
-<body class="bg-gray-100 min-h-screen">
-    <header class="bg-white shadow-md">
+
+<body class="animated-gradient min-h-screen">
+    <header class="glass-effect sticky top-0 z-50 shadow-lg">
         <div class="container mx-auto flex justify-between items-center py-4 px-6">
             <div class="flex items-center">
-                <img alt="Logo" class="mr-2" height="40" src="/icon/ss mobil.jpeg" width="40" />
-                <span class="text-2xl font-bold text-blue-600">Titik Parkir Liar</span>
+                <img alt="Logo"
+                    class="mr-2 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 floating"
+                    height="40" src="/icon/ss mobil.jpeg" width="40" />
+                <span
+                    class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400">
+                    Titik Parkir Liar
+                </span>
             </div>
-            <nav class="hidden md:flex space-x-6">
-                <a class="text-gray-600 hover:text-blue-600" href="index.html"><strong>HOME</strong></a>
-                <a class="text-gray-600 hover:text-blue-600" href="peta.html"><strong>MAP</strong></a>
-                <a class="text-gray-600 hover:text-blue-600" href="about.html"><strong>ABOUT US</strong></a>
-                <a class="text-gray-600 hover:text-blue-600" href="insert.html"><strong>ADD-DATA</strong></a>
+            <nav class="hidden md:flex space-x-8">
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="index.html">
+                    <strong>HOME</strong>
+                </a>
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="peta.html">
+                    <strong>MAP</strong>
+                </a>
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="about.html">
+                    <strong>ABOUT US</strong>
+                </a>
+                <a class="nav-link text-gray-700 hover:text-blue-600 transition-colors duration-300" href="insert.html">
+                    <strong>ADD-DATA</strong>
+                </a>
             </nav>
         </div>
     </header>
 
-    <div class="container mx-auto mt-10 flex gap-8">
-        <!-- Form Container with Fixed Height -->
-        <div class="bg-white p-8 rounded-lg shadow-lg w-1/2 max-h-[600px] overflow-auto">
-            <h2 class="text-2xl font-bold text-center mb-6">Form Insert Data</h2>
-            <form id="dataForm" enctype="multipart/form-data">
-                <div class="mb-4">
-                    <label for="titikX" class="block text-gray-700 font-bold mb-2">Titik X:</label>
-                    <input type="text" id="titikX" name="titikX" required 
-                           class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+    <div class="container mx-auto mt-10 px-4 flex flex-col lg:flex-row gap-8">
+        <!-- Form Container -->
+        <div class="glass-effect p-8 rounded-2xl shadow-xl w-full lg:w-1/2 card-hover">
+            <h2
+                class="text-3xl font-bold text-center mb-8 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400 pulse">
+                Tambah Data Baru
+            </h2>
+            <form id="dataForm" enctype="multipart/form-data" class="space-y-6">
+                <div class="relative group">
+                    <label for="titikX" class="block text-gray-700 font-semibold mb-2 flex items-center">
+                        <i
+                            class="fas fa-map-marker-alt mr-2 text-blue-500 group-hover:text-blue-600 transition-colors"></i>
+                        Titik X:
+                    </label>
+                    <input type="text" id="titikX" name="titikX" required class="w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 
+                                  focus:border-transparent form-input-transition bg-white bg-opacity-80">
                 </div>
-                <div class="mb-4">
-                    <label for="titikY" class="block text-gray-700 font-bold mb-2">Titik Y:</label>
-                    <input type="text" id="titikY" name="titikY" required 
-                           class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                <div class="relative group">
+                    <label for="titikY" class="block text-gray-700 font-semibold mb-2 flex items-center">
+                        <i class="fas fa-map-marker mr-2 text-blue-500 group-hover:text-blue-600 transition-colors"></i>
+                        Titik Y:
+                    </label>
+                    <input type="text" id="titikY" name="titikY" required class="w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 
+                                  focus:border-transparent form-input-transition bg-white bg-opacity-80">
                 </div>
-                <div class="mb-4">
-                    <label for="nama_pemet" class="block text-gray-700 font-bold mb-2">Alamat:</label>
-                    <input type="text" id="nama_pemet" name="nama_pemet" required 
-                           class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                <div class="relative group">
+                    <label for="nama_pemet" class="block text-gray-700 font-semibold mb-2 flex items-center">
+                        <i class="fas fa-map mr-2 text-blue-500 group-hover:text-blue-600 transition-colors"></i>
+                        Alamat:
+                    </label>
+                    <input type="text" id="nama_pemet" name="nama_pemet" required class="w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 
+                                  focus:border-transparent form-input-transition bg-white bg-opacity-80">
                 </div>
-                <div class="mb-4">
-                    <label for="foto" class="block text-gray-700 font-bold mb-2">Foto:</label>
-                    <input type="file" id="foto" name="foto" accept="image/*" required
-                           class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                <div class="relative group">
+                    <label for="foto" class="block text-gray-700 font-semibold mb-2 flex items-center">
+                        <i class="fas fa-camera mr-2 text-blue-500 group-hover:text-blue-600 transition-colors"></i>
+                        Foto:
+                    </label>
+                    <div class="relative">
+                        <input type="file" id="foto" name="foto" accept="image/*" required class="w-full px-4 py-3 border-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 
+                                      focus:border-transparent form-input-transition bg-white bg-opacity-80">
+                        <div class="absolute inset-y-0 right-0 flex items-center pr-3">
+                            <i class="fas fa-upload text-gray-400 group-hover:text-blue-500 transition-colors"></i>
+                        </div>
+                    </div>
                 </div>
-                <div class="text-center">
-                    <button type="submit" 
-                            class="w-full py-2 px-4 bg-blue-700 text-white font-bold rounded-lg hover:bg-blue-600 
-                                   focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
-                        SUBMIT
+
+                <div class="text-center pt-4">
+                    <button type="submit" class="w-full py-3 px-6 bg-gradient-to-r from-blue-600 to-blue-400 text-white font-bold rounded-lg 
+                                   hover:from-blue-700 hover:to-blue-500 focus:outline-none focus:ring-4 focus:ring-blue-500 
+                                   focus:ring-offset-2 transform transition-all duration-300 hover:-translate-y-1 
+                                   shadow-lg hover:shadow-xl">
+                        <i class="fas fa-save mr-2"></i>SUBMIT
                     </button>
                 </div>
             </form>
         </div>
-    
+
         <!-- Table Container -->
-        <div class="bg-white p-6 rounded shadow-lg flex-grow">
-            <h1 class="text-2xl font-bold mb-4">DATA</h1>
+        <div class="glass-effect p-8 rounded-2xl shadow-xl flex-grow card-hover">
+            <h1
+                class="text-3xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-blue-400 pulse">
+                Data Parkir Liar
+            </h1>
             <div class="overflow-x-auto">
-                <table class="min-w-full bg-white border-collapse border border-gray-200">
-                    <thead>
+                <table class="min-w-full bg-white bg-opacity-80 rounded-lg overflow-hidden">
+                    <thead class="bg-gradient-to-r from-blue-50 to-blue-100">
                         <tr>
-                            <th class="border border-gray-200 px-4 py-2 text-left">No</th>
-                            <th class="border border-gray-200 px-4 py-2 text-left">X</th>
-                            <th class="border border-gray-200 px-4 py-2 text-left">Y</th>
-                            <th class="border border-gray-200 px-4 py-2 text-left">Alamat</th>
-                            <th class="border border-gray-200 px-4 py-2 text-left">Gambar</th>
-                        </tr>
+                            <th class="px-6 py-4 text-center text-sm font-semibold text-blue-600">NO</th>
+                            <th class="px-6 py-4 text-center text-sm font-semibold text-blue-600">TITIK X</th>
+                            <th class="px-6 py-4 text-center text-sm font-semibold text-blue-600">TITIK Y</th>
+                            <th class="px-6 py-4 text-center text-sm font-semibold text-blue-600">ALAMAT</th>
+                            <th class="px-6 py-4 text-center text-sm font-semibold text-blue-600">GAMBAR</th>
                     </thead>
-                    <tbody id="tableBody"></tbody>
+                    <tbody id="tableBody" class="divide-y divide-gray-200"></tbody>
                 </table>
             </div>
         </div>
@@ -79,67 +237,204 @@
 
     <script>
         const API_URL = 'http://localhost:3000/api';
+
         async function submitForm(e) {
             e.preventDefault();
+            const submitButton = e.target.querySelector('button[type="submit"]');
+            submitButton.disabled = true;
+            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Menyimpan Data...';
+
             const formData = new FormData(e.target);
             try {
                 const response = await fetch(`${API_URL}/data`, {
                     method: 'POST',
                     body: formData
                 });
-                
+
                 if (!response.ok) {
                     const errorData = await response.json();
                     throw new Error(errorData.error || 'Unknown error occurred');
                 }
-                
+
                 const result = await response.json();
-                alert('Data berhasil ditambahkan!');
+                showNotification('Berhasil!', 'Data telah berhasil ditambahkan.', 'success');
                 e.target.reset();
                 fetchData();
             } catch (error) {
                 console.error('Error:', error);
-                alert('Gagal menambahkan data: ' + error.message);
+                showNotification('Error!', 'Gagal menambahkan data: ' + error.message, 'error');
+            } finally {
+                submitButton.disabled = false;
+                submitButton.innerHTML = '<i class="fas fa-save mr-2"></i>SUBMIT';
             }
+        }
+
+        function showNotification(title, message, type) {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 p-4 rounded-lg shadow-lg glass-effect ${type === 'success' ? 'bg-green-500' : 'bg-red-500'
+                } text-white max-w-md transform transition-all duration-500 translate-y-0 opacity-100 z-50`;
+            notification.innerHTML = `
+                <div class="flex items-center">
+                    <i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle'} text-2xl mr-3"></i>
+                    <div>
+                        <h4 class="font-bold mb-1">${title}</h4>
+                        <p>${message}</p>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                notification.style.transform = 'translateY(-100%)';
+                setTimeout(() => notification.remove(), 500);
+            }, 3000);
         }
 
         async function fetchData() {
             try {
                 const response = await fetch(`${API_URL}/data`);
                 if (!response.ok) throw new Error('Network response was not ok');
-                
+
                 const data = await response.json();
                 const tableBody = document.getElementById('tableBody');
                 tableBody.innerHTML = '';
+
                 data.forEach((item, index) => {
                     const row = `
-                        <tr>
-                            <td class="border border-gray-200 px-4 py-2">${index + 1}</td>
-                            <td class="border border-gray-200 px-4 py-2">${item.x}</td>
-                            <td class="border border-gray-200 px-4 py-2">${item.y}</td>
-                            <td class="border border-gray-200 px-4 py-2">${item.nama_pemet}</td>
-                            <td class="border border-gray-200 px-4 py-2">
-                                ${item.foto_dokum ? 
-                                   `<img src="${item.foto_dokum}" alt="Foto" class="h-40 w-40 object-cover">` : 
-                                    'No Image'}
+                        <tr class="hover:bg-blue-50 transition-colors duration-200">
+                            <td class="px-6 py-4 text-sm text-gray-700">${index + 1}</td>
+                            <td class="px-6 py-4 text-sm text-gray-700">${item.x}</td>
+                            <td class="px-6 py-4 text-sm text-gray-700">${item.y}</td>
+                            <td class="px-6 py-4 text-sm text-gray-700">${item.nama_pemet}</td>
+                            <td class="px-6 py-4">
+                                ${item.foto_dokum ?
+                            `<img src="${item.foto_dokum}" alt="Foto" 
+                                         class="h-40 w-40 object-cover rounded-lg shadow-md hover:shadow-xl 
+                                                transition-all duration-300 hover:scale-105 cursor-pointer">` :
+                            '<span class="text-gray-400"><i class="fas fa-image mr-2"></i>No Image</span>'}
                             </td>
                         </tr>
                     `;
                     tableBody.insertAdjacentHTML('beforeend', row);
                 });
+                // Add event listeners to the newly added images
+                const images = tableBody.querySelectorAll('img');
+                images.forEach(img => {
+                    img.addEventListener('click', () => {
+                        showImageModal(img.src);
+                    });
+                });
             } catch (error) {
                 console.error('Error fetching data:', error);
                 document.getElementById('tableBody').innerHTML = `
                     <tr>
-                        <td colspan="5" class="border border-gray-200 px-4 py-2 text-center text-red-500">
-                            Error loading data: ${error.message}
+                        <td colspan="5" class="px-6 py-4 text-center">
+                            <div class="flex flex-col items-center justify-center space-y-3">
+                                <i class="fas fa-exclamation-circle text-red-500 text-4xl animate-bounce"></i>
+                                <p class="text-red-500 font-semibold">Error loading data: ${error.message}</p>
+                                <button onclick="fetchData()" 
+                                        class="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 
+                                               transition-colors duration-300">
+                                    <i class="fas fa-sync-alt mr-2"></i>Retry
+                                </button>
+                            </div>
                         </td>
                     </tr>
                 `;
             }
         }
+
+        function showImageModal(imgSrc) {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 bg-black bg-opacity-75 transition-opacity duration-300';
+            modal.innerHTML = `
+                <div class="relative max-w-4xl w-full">
+                    <div class="absolute top-0 right-0 -mt-4 -mr-4">
+                        <button class="bg-white rounded-full p-2 hover:bg-gray-100 transition-colors duration-300 shadow-lg"
+                                onclick="this.closest('.fixed').remove()">
+                            <i class="fas fa-times text-gray-600"></i>
+                        </button>
+                    </div>
+                    <img src="${imgSrc}" alt="Preview" 
+                         class="w-full h-auto max-h-[80vh] object-contain rounded-lg shadow-2xl">
+                </div>
+            `;
+            document.body.appendChild(modal);
+
+            // Add fade-in effect
+            requestAnimationFrame(() => {
+                modal.style.opacity = '0';
+                requestAnimationFrame(() => {
+                    modal.style.opacity = '1';
+                });
+            });
+
+            // Close modal on background click
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.style.opacity = '0';
+                    setTimeout(() => modal.remove(), 300);
+                }
+            });
+        }
+
+        // Add loading animation
+        function showLoading() {
+            const loading = document.createElement('div');
+            loading.className = 'fixed inset-0 z-50 flex items-center justify-center bg-white bg-opacity-75';
+            loading.innerHTML = `
+                <div class="text-center">
+                    <div class="inline-block animate-spin rounded-full h-12 w-12 border-4 border-blue-500 border-t-transparent"></div>
+                    <p class="mt-2 text-gray-600">Loading...</p>
+                </div>
+            `;
+            document.body.appendChild(loading);
+            return loading;
+        }
+
+        // Form validation with visual feedback
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {
+            input.addEventListener('invalid', (e) => {
+                e.preventDefault();
+                input.classList.add('border-red-500', 'shake');
+                setTimeout(() => input.classList.remove('shake'), 500);
+            });
+
+            input.addEventListener('input', () => {
+                input.classList.remove('border-red-500');
+            });
+        });
+
+        // Initialize
         document.getElementById('dataForm').addEventListener('submit', submitForm);
-        document.addEventListener('DOMContentLoaded', fetchData);
+        document.addEventListener('DOMContentLoaded', () => {
+            const loading = showLoading();
+            fetchData().finally(() => {
+                setTimeout(() => {
+                    loading.style.opacity = '0';
+                    setTimeout(() => loading.remove(), 300);
+                }, 500);
+            });
+        });
+
+        // Add some nice scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('.card-hover').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-4', 'transition-all', 'duration-700');
+            observer.observe(el);
+        });
     </script>
 </body>
+
 </html>
